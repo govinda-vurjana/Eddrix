@@ -8,16 +8,21 @@
   - Install and configure core dependencies (Framer Motion, React Hook Form, React Query)
   - _Requirements: 6.1, 6.4, 6.5_
 
-- [-] 2. Database Schema and Backend Foundation
+- [x] 2. Database Schema and Backend Foundation
 
-  - [-] 2.1 Set up PostgreSQL database with Prisma ORM
+
+
+  - [x] 2.1 Set up PostgreSQL database with Prisma ORM
+
 
     - Create database schema for students, learning_requests, and mentors tables
     - Configure Prisma client and connection pooling
     - Set up database migrations and seeding scripts
     - _Requirements: 3.1, 3.2_
 
-  - [ ] 2.2 Create Express.js API server with TypeScript
+  - [x] 2.2 Create Express.js API server with TypeScript
+
+
     - Set up Express server with middleware for CORS, rate limiting, and error handling
     - Implement JWT authentication for admin routes
     - Configure environment variables and validation
@@ -28,8 +33,10 @@
     - Write tests for Prisma models and basic API endpoints
     - _Requirements: 3.1_
 
-- [ ] 3. Core API Endpoints Implementation
-  - [ ] 3.1 Implement student request submission API
+- [-] 3. Core API Endpoints Implementation
+
+  - [-] 3.1 Implement student request submission API
+
     - Create POST /api/requests endpoint with validation
     - Implement request data storage and duplicate prevention
     - Add file upload handling for attachments
