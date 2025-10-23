@@ -8,8 +8,10 @@
   - Install and configure core dependencies (Framer Motion, React Hook Form, React Query)
   - _Requirements: 6.1, 6.4, 6.5_
 
-- [ ] 2. Database Schema and Backend Foundation
-  - [ ] 2.1 Set up PostgreSQL database with Prisma ORM
+- [-] 2. Database Schema and Backend Foundation
+
+  - [-] 2.1 Set up PostgreSQL database with Prisma ORM
+
     - Create database schema for students, learning_requests, and mentors tables
     - Configure Prisma client and connection pooling
     - Set up database migrations and seeding scripts
